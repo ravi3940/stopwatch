@@ -1,0 +1,74 @@
+/* Stopwatch.css */
+.stopwatch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  padding: 1rem;
+
+  /* Background */
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+}
+
+.stopwatch-time {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fff; /* white text for contrast */
+  margin-bottom: 2rem;
+  text-align: center;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+.stopwatch-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.stopwatch-buttons button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.stopwatch-buttons button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Button colors */
+.stopwatch-buttons button:nth-child(1) {
+  background-color: #28a745;
+  color: white;
+}
+
+.stopwatch-buttons button:nth-child(2) {
+  background-color: #dc3545;
+  color: white;
+}
+
+.stopwatch-buttons button:nth-child(3) {
+  background-color: #ffc107;
+  color: black;
+}
+
+/* Responsive text */
+@media (max-width: 600px) {
+  .stopwatch-time {
+    font-size: 2rem;
+  }
+
+  .stopwatch-buttons button {
+    flex: 1 1 100px;
+    font-size: 0.9rem;
+    padding: 0.6rem 1rem;
+  }
+}
